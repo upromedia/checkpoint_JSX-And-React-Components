@@ -1,0 +1,29 @@
+.card{
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  height: auto;
+  margin: auto;
+  border: 1px solid gray;
+  border-radius: 10px;
+  padding: 5px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.img{
+  width: 300px;
+  height: auto;
+}
+.name{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 25px;
+}
+.descr{
+  color:gray;
+}
+.price{
+font-weight: 700;
+color: green;
+}
